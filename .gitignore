@@ -1,0 +1,28 @@
+# Project Root .gitignore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Documentation (local docs, not pushed)
+ARCHITECTURE.md
+PROJECT_SUMMARY.md
+QUICKSTART.md
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE Workspace
+.workspace/
+*.sublime-workspace
+*.sublime-project

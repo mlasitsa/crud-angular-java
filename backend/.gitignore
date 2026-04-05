@@ -1,0 +1,42 @@
+# Maven
+target/
+.m2/
+*.jar
+*.war
+*.nar
+*.ear
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Maven
+.classpath
+.project
+.settings/
+bin/
+
+# Build
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
